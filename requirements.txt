@@ -1,0 +1,6 @@
+# Python 3.10+ | CPU analysis and cached reproduction
+numpy>=1.24
+scipy>=1.10
+Pillow>=9.1
+scikit-learn>=1.2
+openpyxl>=3.1

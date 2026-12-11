@@ -1,0 +1,9 @@
+-r requirements.txt
+# Install the PyTorch build matching your CUDA environment.
+torch>=2.6
+transformers>=4.49
+onnxruntime
+tokenizers
+safetensors
+tiktoken
+blobfile
